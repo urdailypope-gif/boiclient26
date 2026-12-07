@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "boiclient",
+  "version": "${version}",
+  "name": "Boi Client",
+  "description": "Boi Client for 26.3 (port in progress).",
+  "environment": "client",
+  "entrypoints": { "client": ["com.boi.client.BoiClient"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": ">=26.3", "fabric-api": "*" }
+}
